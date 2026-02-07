@@ -1,0 +1,13 @@
+:root {
+  --naranja-primario: #FF7300;
+  --azul-oscuro: #1A3D5D;
+  --gris-fondo: #F0F4F8;
+  --gris-sidebar: #E9ECEF;
+  --blanco: #FFFFFF;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--gris-fondo);
+}

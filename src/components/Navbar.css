@@ -1,0 +1,53 @@
+.navbar-header {
+  height: 70px;
+  background: white;
+  display: flex;
+  justify-content: space-between; /* Clave: separa izquierda de derecha */
+  align-items: center;
+  padding: 0 30px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+  width: 100%; /* Asegura que ocupe todo el ancho disponible */
+}
+
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.nav-logo-img {
+  height: 45px; 
+  width: auto;
+}
+
+.nav-brand-title {
+  font-weight: bold;
+  color: #003366;
+  font-size: 1.2rem;
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.user-tag {
+  background: #FF6B00;
+  color: white;
+  padding: 8px 18px;
+  border-radius: 25px;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.nav-icon-btn {
+  font-size: 20px;
+  cursor: pointer;
+  padding: 5px;
+  transition: transform 0.2s;
+}
+
+.nav-icon-btn:hover {
+  transform: scale(1.1);
+}

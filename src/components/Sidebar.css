@@ -1,0 +1,66 @@
+.sidebar {
+  width: 260px;
+  height: 100vh;
+  background-color: #E6EEF3; /* Gris azulado suave de tu diseño */
+  display: flex;
+  flex-direction: column;
+  border-right: 1px solid #d1d9e0;
+}
+
+.sidebar-header {
+  padding: 30px 20px;
+  color: #003366;
+  text-align: center;
+}
+
+.sidebar-nav {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 15px; /* Espacio entre botones */
+  padding: 10px 20px;
+}
+
+/* ESTILO DE LOS BOTONES NARANJAS */
+.sidebar-button {
+  background-color: #FF6B00; /* Naranja principal */
+  color: white;
+  border: none;
+  padding: 14px 20px;
+  border-radius: 12px; /* Redondeado profesional */
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 6px rgba(255, 107, 0, 0.2);
+}
+
+.sidebar-button:hover {
+  background-color: #e65a00;
+  transform: translateX(5px); /* Efecto de desplazamiento */
+  box-shadow: 0 6px 12px rgba(255, 107, 0, 0.3);
+}
+
+.sidebar-button .icon {
+  font-size: 1.2rem;
+}
+
+/* Botón de Salir al fondo */
+.sidebar-footer {
+  padding: 20px;
+  border-top: 1px solid #d1d9e0;
+}
+
+.logout-link {
+  background: transparent;
+  border: none;
+  color: #d9534f;
+  font-weight: bold;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}

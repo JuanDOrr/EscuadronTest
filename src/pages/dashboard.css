@@ -1,0 +1,108 @@
+/* Estructura Base */
+.dashboard-layout {
+  display: flex;
+  height: 100vh;
+  width: 100vw;
+  overflow: hidden;
+  background-color: #f4f7f6;
+}
+
+.main-viewport {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.content-area {
+  flex: 1;
+  padding: 30px;
+  display: flex; /* Permite que el hijo crezca */
+}
+
+/* Tarjeta de Bienvenida Gigante */
+.welcome-full-card {
+
+  flex: 1; /* Ocupa todo el ancho y alto disponible */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.welcome-body {
+  text-align: center;
+  max-width: 800px;
+  padding: 40px;
+}
+
+/* El Logo Grande */
+.hero-logo {
+  width: 100%;
+  max-width: 500px; /* Tamaño grande según tu imagen */
+  height: auto;
+  margin-bottom: 20px;
+  filter: drop-shadow(0 5px 15px rgba(0,0,0,0.1));
+}
+
+.hero-title {
+  color: #002d54;
+  font-size: clamp(24px, 5vw, 42px); /* Tamaño responsivo */
+  font-weight: 800;
+  margin-bottom: 15px;
+}
+
+.hero-subtitle {
+  color: #6c757d;
+  font-size: 1.2rem;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.btn-new-user {
+    background-color: #003366;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-new-user:hover {
+    background-color: #004080;
+    transform: scale(1.05);
+}
+
+.badge-rol {
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.badge-rol.administrador { background: #ffe3e3; color: #d32f2f; }
+.badge-rol.agente { background: #e3f2fd; color: #1976d2; }
+.badge-rol.coordinador { background: #f3e5f5; color: #7b1fa2; }
+
+.admin-modal {
+    width: 400px !important;
+}
+
+.form-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+/* Para que combine con tu captura de Gestión de Tickets */
+.badge-rol {
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    padding: 2px 8px;
+    background-color: white;
+    font-family: inherit;
+    font-size: 14px;
+}
